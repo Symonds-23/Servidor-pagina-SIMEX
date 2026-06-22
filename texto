@@ -1,0 +1,14 @@
+1. Diseñar una app para agregar publicaciones con formato especifico
+    ¿Como alacenar los datos en un input?
+        1. Crear el <input> en HTML.
+        2. Obtener el valor del input con JavaScript (.value).
+        3. Detectar cuándo el usuario quiere guardar el dato (por ejemplo, al hacer clic en un botón).
+        4. Enviar el dato al servidor mediante una petición HTTP (POST).
+        5. Recibir el dato en el servidor (Express).
+        6. Validar que el dato sea correcto.
+        7. Ejecutar una consulta SQL INSERT en PostgreSQL.
+        8. Confirmar que el dato se guardó correctamente.
+        9. Enviar una respuesta al navegador.
+        10. Mostrar un mensaje de éxito o error al usuario.
+        11. Entender los estados de git hub
+
